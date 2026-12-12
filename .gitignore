@@ -1,0 +1,33 @@
+@'
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Input videos
+input/*
+!input/.gitkeep
+
+# Previous outputs
+/output_prev/
+
+# Generated videos
+/output/*.mp4
+!/output/demo_final.mp4
+
+# Model weights
+*.pt
+*.onnx
+
+# Secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+'@ | Set-Content -Encoding utf8 .gitignore

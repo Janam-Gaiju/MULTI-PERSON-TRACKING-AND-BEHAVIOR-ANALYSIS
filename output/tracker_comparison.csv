@@ -1,0 +1,2 @@
+tracker,frames,proc_fps,ids_total,ids_under_1s,ids_3s_or_more,median_life_sec,handover_proxy,handover_interior
+config/bytetrack_custom.yaml,1452,17.96,69,9,45,4.81,17,17

@@ -1,0 +1,35 @@
+{
+  "source": {
+    "path": "input/sample_video.mp4",
+    "fps": 25.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "frames_processed": 500
+  },
+  "hardware": {
+    "device": "cpu",
+    "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "gpu": null
+  },
+  "model": {
+    "weights": "yolo11n-pose.pt",
+    "tracker": "config/bytetrack_custom.yaml",
+    "confidence": 0.1,
+    "imgsz": 960
+  },
+  "processing_fps": 18.98,
+  "stage_ms_per_frame": {
+    "pose_detect_track": 36.22,
+    "analytics": 0.13,
+    "overlay_write": 11.87
+  },
+  "confirmed_ids": 18,
+  "events_logged": 35,
+  "action_label_changes": {
+    "Walking": 16,
+    "Standing": 5
+  }
+}

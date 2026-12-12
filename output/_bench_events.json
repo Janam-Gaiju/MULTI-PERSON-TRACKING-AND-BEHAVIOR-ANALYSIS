@@ -1,0 +1,317 @@
+[
+  {
+    "timestamp": "00:00:00.36",
+    "track_id": 1,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "zone_enter",
+    "confidence": 0.84
+  },
+  {
+    "timestamp": "00:00:00.36",
+    "track_id": 7,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "zone_enter",
+    "confidence": 0.89
+  },
+  {
+    "timestamp": "00:00:00.52",
+    "track_id": 1,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 0.2,
+    "event_type": "zone_exit",
+    "confidence": 0.74
+  },
+  {
+    "timestamp": "00:00:00.88",
+    "track_id": 1,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.8
+  },
+  {
+    "timestamp": "00:00:00.88",
+    "track_id": 3,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.84
+  },
+  {
+    "timestamp": "00:00:00.88",
+    "track_id": 4,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.9
+  },
+  {
+    "timestamp": "00:00:00.88",
+    "track_id": 5,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.83
+  },
+  {
+    "timestamp": "00:00:00.88",
+    "track_id": 6,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.85
+  },
+  {
+    "timestamp": "00:00:00.88",
+    "track_id": 7,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 0.5,
+    "event_type": "action_change",
+    "confidence": 0.88
+  },
+  {
+    "timestamp": "00:00:00.96",
+    "track_id": 7,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 0.6,
+    "event_type": "zone_exit",
+    "confidence": 0.84
+  },
+  {
+    "timestamp": "00:00:01.96",
+    "track_id": 5,
+    "zone": null,
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.82
+  },
+  {
+    "timestamp": "00:00:02.28",
+    "track_id": 6,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "zone_enter",
+    "confidence": 0.84
+  },
+  {
+    "timestamp": "00:00:03.60",
+    "track_id": 6,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 1.3,
+    "event_type": "zone_exit",
+    "confidence": null
+  },
+  {
+    "timestamp": "00:00:06.96",
+    "track_id": 11,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.8
+  },
+  {
+    "timestamp": "00:00:07.20",
+    "track_id": 12,
+    "zone": "Zone A - Gaming Table",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "zone_enter",
+    "confidence": 0.75
+  },
+  {
+    "timestamp": "00:00:07.24",
+    "track_id": 12,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.62
+  },
+  {
+    "timestamp": "00:00:08.76",
+    "track_id": 13,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.6
+  },
+  {
+    "timestamp": "00:00:08.96",
+    "track_id": 12,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 1.8,
+    "event_type": "action_change",
+    "confidence": 0.87
+  },
+  {
+    "timestamp": "00:00:08.96",
+    "track_id": 15,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.8
+  },
+  {
+    "timestamp": "00:00:09.00",
+    "track_id": 17,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event_type": "zone_enter",
+    "confidence": 0.5
+  },
+  {
+    "timestamp": "00:00:09.28",
+    "track_id": 16,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.71
+  },
+  {
+    "timestamp": "00:00:09.52",
+    "track_id": 17,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 0.5,
+    "event_type": "action_change",
+    "confidence": 0.31
+  },
+  {
+    "timestamp": "00:00:09.64",
+    "track_id": 17,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 0.6,
+    "event_type": "zone_exit",
+    "confidence": null
+  },
+  {
+    "timestamp": "00:00:09.72",
+    "track_id": 12,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 2.5,
+    "event_type": "zone_exit",
+    "confidence": 0.78
+  },
+  {
+    "timestamp": "00:00:10.16",
+    "track_id": 12,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 2.5,
+    "event_type": "zone_enter",
+    "confidence": 0.73
+  },
+  {
+    "timestamp": "00:00:11.12",
+    "track_id": 19,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.67
+  },
+  {
+    "timestamp": "00:00:11.28",
+    "track_id": 21,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.57
+  },
+  {
+    "timestamp": "00:00:12.00",
+    "track_id": 13,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "zone_enter",
+    "confidence": 0.87
+  },
+  {
+    "timestamp": "00:00:12.24",
+    "track_id": 12,
+    "zone": "Zone A - Gaming Table",
+    "action": "Standing",
+    "dwell_time_sec": 4.6,
+    "event_type": "zone_exit",
+    "confidence": 0.88
+  },
+  {
+    "timestamp": "00:00:12.92",
+    "track_id": 5,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.79
+  },
+  {
+    "timestamp": "00:00:13.36",
+    "track_id": 5,
+    "zone": null,
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.77
+  },
+  {
+    "timestamp": "00:00:13.60",
+    "track_id": 23,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.44
+  },
+  {
+    "timestamp": "00:00:14.12",
+    "track_id": 13,
+    "zone": "Zone B - Cashier / Restricted",
+    "action": "Walking",
+    "dwell_time_sec": 2.1,
+    "event_type": "zone_exit",
+    "confidence": null
+  },
+  {
+    "timestamp": "00:00:14.20",
+    "track_id": 24,
+    "zone": null,
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.37
+  },
+  {
+    "timestamp": "00:00:19.56",
+    "track_id": 5,
+    "zone": null,
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event_type": "action_change",
+    "confidence": 0.87
+  }
+]

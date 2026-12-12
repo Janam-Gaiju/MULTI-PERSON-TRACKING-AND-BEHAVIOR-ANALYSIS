@@ -1,0 +1,48 @@
+video:
+  #source: "input/sample_video.mp4"
+  source: "input/retailstore.mp4"
+  output: "output/annotated_demo.mp4"
+  frame_limit: 0            # 0 = full clip; use 300 while developing
+
+model:
+  weights: "yolo11n-pose.pt"
+  tracker: "config/bytetrack_custom.yaml"
+  confidence: 0.1
+  imgsz: 960
+  device: "auto"            # auto -> CUDA if available, else CPU
+
+preprocess:
+  clahe: true                 # low-light toggle (tested in hours 15-18)
+
+analytics:
+  enter_frames: 4          # debounce: consecutive frames inside before ENTER
+  exit_frames: 15            # debounce: consecutive frames outside before EXIT
+  track_loss_grace_sec: 1.0
+  trajectory_length: 45
+  behavior_window_sec: 1.5
+  loitering_threshold_sec: 15
+  walk_speed_bbox_per_sec: 0.25   # speed normalized by bbox height; tune on your clip
+  min_keypoint_conf: 0.5
+  min_track_frames: 10        # confirmation gate: ignore IDs seen fewer frames
+  behavior_smooth_frames: 15  # majority-vote window
+  min_bbox_height_px: 40      # smaller boxes give "Unknown" (motion too noisy)
+  hand_raise_enabled: false   # turn on only if the clip shows raised hands
+  hand_raise_frames: 8
+  debug: true                 # shows speed (v=...) above each person for tuning
+
+# Replace with real polygons from tools/draw_zones.py
+#zones:
+  #- name: "Zone A - Gaming Table"
+  #  polygon: [[100, 100], [500, 100], [500, 400], [100, 400]]
+ # - name: "Zone B - Cashier / Restricted"
+  #  polygon: [[550, 100], [900, 100], [900, 450], [550, 450]]
+
+
+zones:
+  - name: "Zone A - Reception Counter"
+    polygon: [[208, 178], [369, 155], [524, 341], [374, 503]]
+  - name: "Zone B - Staff Area"
+    polygon: [[36, 192], [178, 169], [324, 525], [132, 613]]
+
+overlay:
+  skeleton: true

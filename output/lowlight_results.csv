@@ -1,0 +1,4 @@
+variant,frames_sampled,total_detections,mean_per_frame
+original,100,553,5.53
+dark,100,487,4.87
+dark+clahe,100,509,5.09

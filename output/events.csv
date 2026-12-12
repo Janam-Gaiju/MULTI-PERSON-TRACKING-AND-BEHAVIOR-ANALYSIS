@@ -1,0 +1,264 @@
+timestamp,track_id,zone,action,dwell_time_sec,event_type,confidence
+00:00:01.53,1,,Standing,0.0,action_change,0.88
+00:00:01.53,2,,Standing,0.0,action_change,0.87
+00:00:01.53,3,,Standing,0.0,action_change,0.84
+00:00:01.53,4,,Standing,0.0,action_change,0.82
+00:00:01.53,5,,Standing,0.0,action_change,0.78
+00:00:01.53,6,,Standing,0.0,action_change,0.53
+00:00:01.53,7,,Standing,0.0,action_change,0.52
+00:00:03.82,8,Zone A - Reception Counter,Standing,0.0,zone_enter,0.63
+00:00:03.90,5,,Walking,0.0,action_change,0.88
+00:00:03.90,6,,Walking,0.0,action_change,0.49
+00:00:04.12,1,,Walking,0.0,action_change,0.78
+00:00:04.43,10,Zone B - Staff Area,Walking,0.0,zone_enter,0.71
+00:00:04.66,8,Zone A - Reception Counter,Standing,0.8,action_change,0.64
+00:00:04.66,9,,Standing,0.0,action_change,0.27
+00:00:04.74,9,Zone A - Reception Counter,Standing,0.0,zone_enter,0.33
+00:00:05.27,6,,Standing,0.0,action_change,0.5
+00:00:05.27,10,Zone B - Staff Area,Walking,0.8,action_change,0.62
+00:00:05.27,9,Zone A - Reception Counter,Standing,0.5,zone_exit,0.41
+00:00:05.42,10,Zone B - Staff Area,Standing,1.0,action_change,0.62
+00:00:05.42,11,,Walking,0.0,action_change,0.86
+00:00:06.34,4,Zone A - Reception Counter,Standing,0.0,zone_enter,0.56
+00:00:07.10,11,,Standing,0.0,action_change,0.87
+00:00:07.10,1,,Standing,0.0,action_change,0.54
+00:00:07.48,10,Zone B - Staff Area,Walking,3.1,action_change,0.71
+00:00:08.10,8,Zone A - Reception Counter,Walking,4.3,action_change,0.79
+00:00:09.09,3,,Walking,0.0,action_change,0.77
+00:00:09.17,4,Zone A - Reception Counter,Walking,2.8,zone_exit,0.84
+00:00:09.32,10,Zone B - Staff Area,Standing,4.9,action_change,0.62
+00:00:09.32,1,,Walking,0.0,action_change,0.72
+00:00:09.39,14,Zone A - Reception Counter,Standing,0.0,zone_enter,0.4
+00:00:09.55,12,,Walking,0.0,action_change,0.86
+00:00:09.62,8,Zone A - Reception Counter,Standing,5.8,action_change,0.86
+00:00:09.93,4,Zone A - Reception Counter,Walking,3.6,action_change,0.89
+00:00:10.01,11,,Walking,0.0,action_change,0.88
+00:00:10.08,10,Zone B - Staff Area,Walking,5.7,action_change,0.67
+00:00:10.39,14,Zone A - Reception Counter,Standing,1.0,action_change,0.23
+00:00:10.85,12,,Standing,0.0,action_change,0.89
+00:00:11.07,4,,Standing,0.0,action_change,0.84
+00:00:11.30,11,,Standing,0.0,action_change,0.91
+00:00:11.30,14,Zone A - Reception Counter,Walking,1.9,action_change,0.46
+00:00:11.46,10,Zone B - Staff Area,Standing,7.0,action_change,0.12
+00:00:11.46,12,,Walking,0.0,action_change,0.88
+00:00:11.46,10,Zone B - Staff Area,Standing,7.0,zone_exit,
+00:00:11.53,14,Zone A - Reception Counter,Standing,2.1,action_change,0.49
+00:00:11.69,2,Zone B - Staff Area,Standing,0.0,zone_enter,0.81
+00:00:11.76,3,,Standing,0.0,action_change,0.87
+00:00:11.76,8,Zone A - Reception Counter,Standing,7.9,zone_exit,
+00:00:12.37,4,Zone B - Staff Area,Standing,0.0,zone_enter,0.49
+00:00:12.98,12,,Standing,0.0,action_change,0.88
+00:00:13.06,4,Zone B - Staff Area,Standing,0.7,zone_exit,0.75
+00:00:13.29,8,Zone A - Reception Counter,Walking,7.9,zone_enter,0.38
+00:00:13.37,8,,Walking,0.0,action_change,0.57
+00:00:13.44,14,Zone A - Reception Counter,Standing,4.0,zone_exit,
+00:00:14.21,8,Zone A - Reception Counter,Standing,8.9,action_change,0.26
+00:00:14.66,8,Zone A - Reception Counter,Standing,9.3,zone_exit,
+00:00:14.89,19,,Standing,0.0,action_change,0.41
+00:00:15.43,6,,Walking,0.0,action_change,0.76
+00:00:15.50,12,,Walking,0.0,action_change,0.83
+00:00:16.57,3,,Walking,0.0,action_change,0.8
+00:00:16.96,12,,Standing,0.0,action_change,0.82
+00:00:17.11,20,Zone A - Reception Counter,Standing,0.0,zone_enter,0.47
+00:00:17.95,20,Zone A - Reception Counter,Standing,0.8,action_change,0.26
+00:00:18.02,3,,Standing,0.0,action_change,0.87
+00:00:18.18,19,Zone A - Reception Counter,Standing,0.0,zone_enter,0.72
+00:00:18.56,21,,Walking,0.0,action_change,0.68
+00:00:18.71,19,Zone A - Reception Counter,Walking,0.5,action_change,0.72
+00:00:19.09,22,,Walking,0.0,action_change,0.68
+00:00:19.25,22,,Standing,0.0,action_change,0.58
+00:00:20.09,2,Zone B - Staff Area,Standing,8.4,zone_exit,0.83
+00:00:20.16,19,Zone A - Reception Counter,Standing,2.0,action_change,0.72
+00:00:20.16,23,,Standing,0.0,action_change,0.46
+00:00:20.93,24,,Standing,0.0,action_change,0.52
+00:00:21.00,22,,Walking,0.0,action_change,0.71
+00:00:21.00,20,Zone A - Reception Counter,Standing,3.9,zone_exit,
+00:00:21.39,24,,Walking,0.0,action_change,0.86
+00:00:21.69,4,Zone A - Reception Counter,Standing,2.8,zone_enter,0.63
+00:00:22.61,4,Zone A - Reception Counter,Walking,3.7,action_change,0.5
+00:00:22.68,4,Zone A - Reception Counter,Standing,3.8,zone_exit,0.73
+00:00:22.91,4,Zone A - Reception Counter,Standing,4.0,action_change,0.76
+00:00:22.91,21,,Standing,0.0,action_change,0.47
+00:00:23.45,27,,Standing,0.0,action_change,0.45
+00:00:23.52,4,Zone A - Reception Counter,Walking,4.7,action_change,0.76
+00:00:23.68,4,Zone A - Reception Counter,Standing,4.8,action_change,0.8
+00:00:23.68,22,,Standing,0.0,action_change,0.36
+00:00:23.75,20,Zone A - Reception Counter,Standing,3.9,zone_enter,0.42
+00:00:24.06,4,,Walking,0.0,action_change,0.63
+00:00:24.29,4,,Standing,0.0,action_change,0.72
+00:00:24.36,27,,Walking,0.0,action_change,0.45
+00:00:24.44,12,,Standing,0.0,action_change,0.52
+00:00:24.59,24,,Standing,0.0,action_change,0.89
+00:00:25.13,27,,Standing,0.0,action_change,0.56
+00:00:25.28,2,,Walking,0.0,action_change,0.83
+00:00:25.66,2,,Standing,0.0,action_change,0.87
+00:00:25.66,11,,Walking,0.0,action_change,0.82
+00:00:26.35,28,Zone B - Staff Area,Standing,0.0,zone_enter,0.53
+00:00:27.04,20,Zone A - Reception Counter,Walking,7.2,action_change,0.23
+00:00:27.11,11,,Standing,0.0,action_change,0.84
+00:00:27.19,28,Zone B - Staff Area,Standing,0.8,action_change,0.58
+00:00:27.88,20,Zone A - Reception Counter,Standing,8.0,zone_exit,0.66
+00:00:28.87,4,Zone A - Reception Counter,Standing,3.8,zone_enter,0.65
+00:00:28.95,20,Zone A - Reception Counter,Standing,9.1,action_change,0.45
+00:00:29.56,4,Zone A - Reception Counter,Walking,4.5,action_change,0.65
+00:00:29.86,24,,Walking,0.0,action_change,0.88
+00:00:29.94,4,Zone A - Reception Counter,Walking,4.9,zone_exit,0.74
+00:00:30.78,24,Zone A - Reception Counter,Walking,0.0,zone_enter,0.87
+00:00:30.86,2,Zone B - Staff Area,Standing,8.4,zone_enter,0.87
+00:00:31.85,4,,Standing,0.0,action_change,0.8
+00:00:32.08,24,Zone A - Reception Counter,Standing,1.3,action_change,0.87
+00:00:32.15,2,Zone B - Staff Area,Standing,9.7,zone_exit,0.86
+00:00:32.38,29,,Standing,0.0,action_change,0.48
+00:00:32.38,30,,Standing,0.0,action_change,0.42
+00:00:32.38,19,Zone A - Reception Counter,Standing,14.2,zone_exit,
+00:00:33.38,4,Zone A - Reception Counter,Standing,4.9,zone_enter,0.73
+00:00:33.38,20,Zone A - Reception Counter,Standing,8.0,zone_enter,0.46
+00:00:33.83,24,Zone A - Reception Counter,Walking,3.1,action_change,0.81
+00:00:33.91,29,,Walking,0.0,action_change,0.54
+00:00:34.37,24,Zone A - Reception Counter,Walking,3.6,zone_exit,0.36
+00:00:34.45,19,Zone A - Reception Counter,Standing,14.2,zone_enter,0.69
+00:00:35.59,4,Zone A - Reception Counter,Standing,7.1,zone_exit,0.79
+00:00:35.74,19,Zone A - Reception Counter,Walking,15.5,action_change,0.61
+00:00:37.20,32,,Standing,0.0,action_change,0.36
+00:00:37.35,4,Zone A - Reception Counter,Standing,7.1,zone_enter,0.68
+00:00:38.42,20,Zone A - Reception Counter,Walking,13.1,zone_exit,0.83
+00:00:38.72,28,Zone B - Staff Area,Standing,12.4,zone_exit,
+00:00:38.88,19,Zone A - Reception Counter,Standing,18.6,action_change,0.47
+00:00:38.95,20,Zone A - Reception Counter,Walking,13.6,action_change,0.78
+00:00:39.95,33,Zone A - Reception Counter,Standing,0.0,zone_enter,0.46
+00:00:40.02,19,Zone A - Reception Counter,Walking,19.8,action_change,0.76
+00:00:40.25,34,Zone B - Staff Area,Standing,0.0,zone_enter,0.61
+00:00:40.40,20,,Standing,0.0,action_change,0.78
+00:00:40.71,4,Zone A - Reception Counter,Standing,10.5,zone_exit,0.83
+00:00:40.79,33,Zone A - Reception Counter,Standing,0.8,action_change,0.5
+00:00:41.09,34,Zone B - Staff Area,Standing,0.8,action_change,0.64
+00:00:41.40,19,Zone A - Reception Counter,Standing,21.2,action_change,0.8
+00:00:41.55,20,Zone A - Reception Counter,Standing,13.1,zone_enter,0.54
+00:00:42.08,4,,Walking,0.0,action_change,0.86
+00:00:42.47,20,Zone A - Reception Counter,Walking,14.0,zone_exit,0.48
+00:00:42.62,33,Zone A - Reception Counter,Standing,2.7,zone_exit,
+00:00:43.08,34,Zone B - Staff Area,Walking,2.8,action_change,0.47
+00:00:43.15,20,Zone A - Reception Counter,Walking,14.7,action_change,0.45
+00:00:43.69,20,,Standing,0.0,action_change,0.64
+00:00:43.84,34,Zone B - Staff Area,Standing,3.6,action_change,0.53
+00:00:44.07,2,Zone B - Staff Area,Standing,9.7,zone_enter,0.83
+00:00:44.22,20,Zone A - Reception Counter,Standing,14.0,zone_enter,0.8
+00:00:44.53,34,Zone B - Staff Area,Walking,4.3,action_change,0.32
+00:00:45.14,2,Zone B - Staff Area,Standing,10.8,zone_exit,0.86
+00:00:45.22,20,Zone A - Reception Counter,Walking,15.0,action_change,0.77
+00:00:45.22,35,Zone A - Reception Counter,Standing,0.0,zone_enter,0.74
+00:00:46.06,35,Zone A - Reception Counter,Standing,0.8,action_change,0.78
+00:00:46.13,20,Zone A - Reception Counter,Standing,15.9,action_change,0.77
+00:00:46.74,36,,Standing,0.0,action_change,0.76
+00:00:46.74,20,Zone A - Reception Counter,Standing,16.5,zone_exit,0.84
+00:00:47.43,34,Zone B - Staff Area,Standing,7.2,action_change,0.73
+00:00:47.74,36,,Walking,0.0,action_change,0.81
+00:00:48.42,20,Zone A - Reception Counter,Standing,16.5,zone_enter,0.56
+00:00:49.03,36,Zone A - Reception Counter,Walking,0.0,zone_enter,0.6
+00:00:49.64,38,Zone A - Reception Counter,Standing,0.0,zone_enter,0.43
+00:00:50.18,19,Zone A - Reception Counter,Standing,29.9,zone_exit,
+00:00:50.33,35,Zone A - Reception Counter,Standing,5.1,zone_exit,
+00:00:50.48,38,Zone A - Reception Counter,Standing,0.8,action_change,0.43
+00:00:51.40,39,,Standing,0.0,action_change,0.29
+00:00:51.40,38,Zone A - Reception Counter,Standing,1.8,zone_exit,
+00:00:51.40,20,Zone A - Reception Counter,Standing,19.5,zone_exit,0.88
+00:00:51.63,36,Zone A - Reception Counter,Standing,2.6,action_change,0.69
+00:00:52.01,35,Zone A - Reception Counter,Standing,5.1,zone_enter,0.55
+00:00:52.47,40,Zone A - Reception Counter,Standing,0.0,zone_enter,0.51
+00:00:52.78,11,,Walking,0.0,action_change,0.76
+00:00:52.93,36,Zone A - Reception Counter,Walking,3.9,action_change,0.8
+00:00:53.31,36,Zone A - Reception Counter,Standing,4.3,action_change,0.61
+00:00:53.31,40,Zone A - Reception Counter,Standing,0.8,action_change,0.71
+00:00:53.77,2,,Walking,0.0,action_change,0.89
+00:00:54.07,36,Zone A - Reception Counter,Standing,5.0,zone_exit,0.78
+00:00:54.69,2,,Standing,0.0,action_change,0.9
+00:00:55.22,35,Zone A - Reception Counter,Standing,8.3,zone_exit,
+00:00:55.45,20,Zone A - Reception Counter,Standing,19.5,zone_enter,0.81
+00:00:55.91,2,,Walking,0.0,action_change,0.88
+00:00:56.21,20,Zone A - Reception Counter,Walking,20.2,action_change,0.78
+00:00:56.60,2,,Standing,0.0,action_change,0.89
+00:00:56.98,20,Zone A - Reception Counter,Standing,21.0,action_change,0.84
+00:00:58.43,11,Zone A - Reception Counter,Walking,0.0,zone_enter,0.7
+00:00:59.65,40,Zone A - Reception Counter,Standing,7.2,zone_exit,
+00:01:00.11,11,Zone A - Reception Counter,Walking,1.7,zone_exit,
+00:01:00.80,35,Zone A - Reception Counter,Standing,8.3,zone_enter,0.61
+00:01:01.25,44,,Standing,0.0,action_change,0.83
+00:01:01.33,20,Zone A - Reception Counter,Walking,25.4,action_change,0.79
+00:01:01.64,35,Zone A - Reception Counter,Standing,9.2,action_change,0.33
+00:01:01.94,40,Zone A - Reception Counter,Standing,7.2,zone_enter,0.67
+00:01:02.17,40,Zone A - Reception Counter,Walking,7.4,zone_exit,0.49
+00:01:02.32,36,Zone A - Reception Counter,Standing,5.0,zone_enter,0.85
+00:01:02.48,34,Zone B - Staff Area,Loitering,22.2,loitering_start,0.73
+00:01:02.71,36,Zone A - Reception Counter,Walking,5.4,action_change,0.84
+00:01:02.78,40,Zone A - Reception Counter,Walking,8.0,action_change,0.47
+00:01:02.93,46,,Standing,0.0,action_change,0.73
+00:01:03.16,36,Zone A - Reception Counter,Walking,5.9,zone_exit,0.76
+00:01:03.16,20,Zone A - Reception Counter,Walking,27.2,zone_exit,0.45
+00:01:04.92,36,,Standing,0.0,action_change,0.79
+00:01:07.59,47,,Walking,0.0,action_change,0.89
+00:01:07.82,35,Zone A - Reception Counter,Walking,15.4,action_change,0.75
+00:01:08.43,35,Zone A - Reception Counter,Standing,16.0,action_change,0.77
+00:01:08.51,40,,Standing,0.0,action_change,0.36
+00:01:11.95,48,,Standing,0.0,action_change,0.66
+00:01:14.16,36,Zone A - Reception Counter,Standing,5.9,zone_enter,0.41
+00:01:14.39,49,,Standing,0.0,action_change,0.2
+00:01:14.47,36,Zone A - Reception Counter,Standing,6.2,zone_exit,0.63
+00:01:15.99,50,,Standing,0.0,action_change,0.45
+00:01:15.99,51,Zone A - Reception Counter,Standing,0.0,zone_enter,0.44
+00:01:16.99,51,Zone A - Reception Counter,Standing,1.0,action_change,0.85
+00:01:17.45,52,Zone B - Staff Area,Walking,0.0,zone_enter,0.2
+00:01:17.98,51,Zone A - Reception Counter,Walking,2.0,zone_exit,
+00:01:18.21,51,Zone A - Reception Counter,Walking,2.2,action_change,0.83
+00:01:18.29,52,Zone B - Staff Area,Walking,0.8,action_change,0.31
+00:01:18.36,52,Zone B - Staff Area,Walking,0.9,zone_exit,0.15
+00:01:18.59,53,,Standing,0.0,action_change,0.31
+00:01:19.05,52,Zone A - Reception Counter,Walking,0.0,zone_enter,0.27
+00:01:20.35,46,,Walking,0.0,action_change,0.78
+00:01:20.42,52,Zone A - Reception Counter,Standing,1.4,action_change,0.12
+00:01:20.58,52,Zone A - Reception Counter,Standing,1.5,zone_exit,
+00:01:20.88,36,Zone A - Reception Counter,Standing,6.2,zone_enter,0.77
+00:01:21.11,36,Zone A - Reception Counter,Standing,6.4,zone_exit,0.87
+00:01:21.26,54,Zone A - Reception Counter,Walking,0.0,zone_enter,0.32
+00:01:21.34,32,,Walking,0.0,action_change,0.12
+00:01:21.72,46,Zone A - Reception Counter,Walking,0.0,zone_enter,0.63
+00:01:22.10,54,Zone A - Reception Counter,Walking,0.8,action_change,0.6
+00:01:22.41,54,Zone A - Reception Counter,Walking,1.1,zone_exit,
+00:01:22.79,52,Zone A - Reception Counter,Standing,1.5,zone_enter,0.61
+00:01:22.87,56,Zone A - Reception Counter,Walking,0.0,zone_enter,0.67
+00:01:23.02,35,Zone A - Reception Counter,Walking,30.6,zone_exit,
+00:01:23.25,52,Zone A - Reception Counter,Walking,2.0,action_change,0.59
+00:01:23.33,35,Zone A - Reception Counter,Walking,30.9,action_change,0.26
+00:01:23.33,55,,Standing,0.0,action_change,0.83
+00:01:23.71,56,Zone A - Reception Counter,Walking,0.8,action_change,0.42
+00:01:23.86,56,Zone A - Reception Counter,Walking,1.0,zone_exit,
+00:01:24.09,52,Zone A - Reception Counter,Standing,2.8,action_change,0.82
+00:01:24.24,52,Zone A - Reception Counter,Standing,3.0,zone_exit,0.75
+00:01:24.55,46,Zone A - Reception Counter,Standing,2.8,action_change,0.83
+00:01:27.30,46,Zone A - Reception Counter,Walking,5.6,zone_exit,
+00:01:27.53,46,Zone A - Reception Counter,Walking,5.8,action_change,0.59
+00:01:27.83,52,Zone A - Reception Counter,Standing,3.0,zone_enter,0.5
+00:01:28.06,57,,Walking,0.0,action_change,0.44
+00:01:29.28,36,,Walking,0.0,action_change,0.83
+00:01:30.35,36,Zone A - Reception Counter,Walking,6.4,zone_enter,0.85
+00:01:30.74,36,Zone A - Reception Counter,Standing,6.8,action_change,0.85
+00:01:31.04,55,,Walking,0.0,action_change,0.47
+00:01:31.42,36,Zone A - Reception Counter,Walking,7.5,action_change,0.76
+00:01:31.42,58,,Standing,0.0,action_change,0.7
+00:01:33.10,57,,Standing,0.0,action_change,0.87
+00:01:33.56,2,,Walking,0.0,action_change,0.9
+00:01:33.71,2,Zone A - Reception Counter,Walking,0.0,zone_enter,0.82
+00:01:34.55,52,Zone A - Reception Counter,Standing,9.7,zone_exit,
+00:01:34.86,2,Zone A - Reception Counter,Walking,1.1,zone_exit,0.81
+00:01:35.09,59,,Standing,0.0,action_change,0.46
+00:01:36.31,2,,Standing,0.0,action_change,0.83
+00:01:36.85,55,,Standing,0.0,action_change,0.86
+00:01:36.85,61,Zone B - Staff Area,Standing,0.0,zone_enter,0.48
+00:01:37.23,36,Zone A - Reception Counter,Standing,13.3,action_change,0.27
+00:01:37.38,36,Zone A - Reception Counter,Standing,13.4,zone_exit,
+00:01:37.46,2,Zone A - Reception Counter,Standing,1.1,zone_enter,0.88
+00:01:37.69,61,Zone B - Staff Area,Standing,0.8,action_change,0.37
+00:01:38.68,60,,Standing,0.0,action_change,0.56
+00:01:39.37,62,,Standing,0.0,action_change,0.5
+00:01:50.82,34,Zone B - Staff Area,Loitering,70.6,zone_exit,
+00:01:50.82,2,Zone A - Reception Counter,Standing,14.5,zone_exit,
+00:01:50.82,61,Zone B - Staff Area,Standing,14.0,zone_exit,

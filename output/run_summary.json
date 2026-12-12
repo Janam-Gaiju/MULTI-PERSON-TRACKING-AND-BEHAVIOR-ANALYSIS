@@ -1,0 +1,36 @@
+{
+  "source": {
+    "path": "input/retailstore.mp4",
+    "fps": 13.093,
+    "resolution": [
+      1270,
+      720
+    ],
+    "frames_processed": 1452
+  },
+  "hardware": {
+    "device": "cpu",
+    "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "gpu": null
+  },
+  "model": {
+    "weights": "yolo11n-pose.pt",
+    "tracker": "config/bytetrack_custom.yaml",
+    "confidence": 0.1,
+    "imgsz": 960
+  },
+  "processing_fps": 12.77,
+  "stage_ms_per_frame": {
+    "pose_detect_track": 65.87,
+    "analytics": 0.27,
+    "overlay_write": 8.9
+  },
+  "confirmed_ids": 50,
+  "events_logged": 263,
+  "action_label_changes": {
+    "Standing": 94,
+    "Walking": 68,
+    "Loitering": 1
+  }
+}
